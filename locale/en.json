@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Drafts and scheduled send",
+    "description": "Right-click the Send button in a chat, then choose \"Save as draft\" to keep the message in this chat's drafts: text and images stay editable, and the drafts list opens like scheduled messages in a messenger. In the list, right-click a draft for Edit, Send now, Set send time, or Delete. Drafts live in this browser profile, and a scheduled message is delivered while DSH is open (or the next time its chat opens)."
+  }
+}

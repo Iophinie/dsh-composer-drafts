@@ -1,0 +1,5 @@
+# The browser half owns the composer gestures and the drafts store; the Host
+# row is inert.
+- insert:
+    - id: dsh-composer-drafts
+      name: '@local/dsh-composer-drafts'

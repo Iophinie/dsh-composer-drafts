@@ -1,0 +1,54 @@
+{
+  "name": "@local/dsh-composer-drafts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Drafts and send-time scheduling in the DeepSeek Harness composer: right-click Send to keep the message for later, edit its text and images, send it now, or schedule it.",
+  "author": "Iophinie",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Iophinie/dsh-composer-drafts.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Iophinie/dsh-composer-drafts/issues"
+  },
+  "homepage": "https://github.com/Iophinie/dsh-composer-drafts#readme",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "composer",
+    "drafts",
+    "scheduled-messages"
+  ]
+}
