@@ -21,7 +21,7 @@ window.__ModuleLoader__.load({
         'panel.subtitle': 'In this chat: {count}',
         'panel.empty': 'No drafts in this chat yet. Right-click the Send button → Save as draft to put the current message here.',
         'panel.hint': 'Right-click a draft to edit it, send it now, or set a send time.',
-        'draft.imageOnly': 'Image',
+        'draft.attachmentsOnly': 'Attachments',
         'draft.savedAt': 'Saved at {time}',
         'draft.scheduledAt': 'Send at {time}',
         'draft.actions': 'Draft actions',
@@ -37,10 +37,12 @@ window.__ModuleLoader__.load({
         'action.replaceSend': 'Replace and send',
         'edit.title': 'Edit draft',
         'edit.text': 'Message text',
-        'edit.images': 'Images',
+        'edit.attachments': 'Attachments',
+        'edit.addPhoto': 'Add photos',
+        'edit.addFiles': 'Add files',
         'edit.imageEdit': 'Edit',
-        'edit.imageRemove': 'Remove',
-        'edit.noImages': 'No images in this draft.',
+        'edit.remove': 'Remove',
+        'edit.noAttachments': 'No attachments in this draft.',
         'edit.placeholder': 'Draft text',
         'image.title': 'Edit image',
         'image.rotateLeft': 'Rotate left',
@@ -60,14 +62,16 @@ window.__ModuleLoader__.load({
         'confirm.replaceText': 'The text and images currently in the composer will be replaced with this draft.',
         'toast.saved': 'Saved to drafts',
         'toast.updated': 'Draft updated',
+        'toast.attachmentsAdded': 'Attachments added',
         'toast.deleted': 'Draft deleted',
         'toast.sent': 'Draft sent',
-        'toast.sendFailed': 'Could not send the draft; it is still in the list',
+        'toast.sendFailed': 'Could not send the draft. The message is still in the composer — try again.',
         'toast.busy': 'The composer is busy; try again in a moment',
         'toast.empty': 'There is nothing to save',
-        'toast.filesUnsupported': 'Drafts support text and images; remove other files first',
+        'toast.attachmentMissing': 'Could not read “{name}”. Re-add it and save the draft again.',
+        'toast.attachmentsUnreadable': 'Could not read the attachments. Re-add them and save the draft again.',
         'toast.captureFailed': 'Could not read the draft content',
-        'toast.restoreFailed': 'Could not restore the images into the composer',
+        'toast.restoreFailed': 'Could not restore the attachments into the composer',
         'toast.scheduled': 'Scheduled: {time}',
         'toast.scheduleCleared': 'Send time removed',
         'toast.invalidTime': 'Choose a future date and time',
@@ -81,7 +85,7 @@ window.__ModuleLoader__.load({
         'panel.subtitle': 'В этом чате: {count}',
         'panel.empty': 'В этом чате пока нет черновиков. Нажмите правой кнопкой на кнопку отправки → «В черновики», чтобы сохранить текущее сообщение.',
         'panel.hint': 'Правый клик по черновику открывает действия: редактировать, отправить сейчас, задать время.',
-        'draft.imageOnly': 'Изображение',
+        'draft.attachmentsOnly': 'Вложения',
         'draft.savedAt': 'Сохранено в {time}',
         'draft.scheduledAt': 'Отправка в {time}',
         'draft.actions': 'Действия с черновиком',
@@ -97,10 +101,12 @@ window.__ModuleLoader__.load({
         'action.replaceSend': 'Заменить и отправить',
         'edit.title': 'Редактирование черновика',
         'edit.text': 'Текст сообщения',
-        'edit.images': 'Изображения',
+        'edit.attachments': 'Вложения',
+        'edit.addPhoto': 'Добавить фото',
+        'edit.addFiles': 'Добавить файлы',
         'edit.imageEdit': 'Изменить',
-        'edit.imageRemove': 'Удалить',
-        'edit.noImages': 'В этом черновике нет изображений.',
+        'edit.remove': 'Удалить',
+        'edit.noAttachments': 'В этом черновике нет вложений.',
         'edit.placeholder': 'Текст черновика',
         'image.title': 'Редактирование изображения',
         'image.rotateLeft': 'Повернуть влево',
@@ -120,14 +126,16 @@ window.__ModuleLoader__.load({
         'confirm.replaceText': 'Текст и изображения в поле ввода будут заменены этим черновиком.',
         'toast.saved': 'Сохранено в черновики',
         'toast.updated': 'Черновик обновлён',
+        'toast.attachmentsAdded': 'Вложения добавлены',
         'toast.deleted': 'Черновик удалён',
         'toast.sent': 'Черновик отправлен',
-        'toast.sendFailed': 'Не удалось отправить черновик; он остался в списке',
+        'toast.sendFailed': 'Не удалось отправить черновик. Сообщение осталось в поле ввода — попробуйте ещё раз.',
         'toast.busy': 'Поле ввода занято, попробуйте через момент',
         'toast.empty': 'Нечего сохранять',
-        'toast.filesUnsupported': 'Черновики поддерживают текст и изображения; уберите остальные файлы',
+        'toast.attachmentMissing': 'Не удалось прочитать файл «{name}». Добавьте его заново и сохраните черновик.',
+        'toast.attachmentsUnreadable': 'Не удалось прочитать вложения. Добавьте их заново и сохраните черновик.',
         'toast.captureFailed': 'Не удалось прочитать содержимое черновика',
-        'toast.restoreFailed': 'Не удалось вернуть изображения в поле ввода',
+        'toast.restoreFailed': 'Не удалось вернуть вложения в поле ввода',
         'toast.scheduled': 'Запланировано: {time}',
         'toast.scheduleCleared': 'Время отправки убрано',
         'toast.invalidTime': 'Выберите будущие дату и время',
@@ -141,7 +149,7 @@ window.__ModuleLoader__.load({
         'panel.subtitle': '此会话：{count}',
         'panel.empty': '此会话还没有草稿。右键点击发送按钮 →「存为草稿」，保存当前消息。',
         'panel.hint': '右键点击草稿可编辑、立即发送或设置发送时间。',
-        'draft.imageOnly': '图片',
+        'draft.attachmentsOnly': '附件',
         'draft.savedAt': '保存于 {time}',
         'draft.scheduledAt': '将于 {time} 发送',
         'draft.actions': '草稿操作',
@@ -157,10 +165,12 @@ window.__ModuleLoader__.load({
         'action.replaceSend': '替换并发送',
         'edit.title': '编辑草稿',
         'edit.text': '消息文本',
-        'edit.images': '图片',
+        'edit.attachments': '附件',
+        'edit.addPhoto': '添加照片',
+        'edit.addFiles': '添加文件',
         'edit.imageEdit': '编辑',
-        'edit.imageRemove': '移除',
-        'edit.noImages': '此草稿没有图片。',
+        'edit.remove': '移除',
+        'edit.noAttachments': '此草稿没有附件。',
         'edit.placeholder': '草稿文本',
         'image.title': '编辑图片',
         'image.rotateLeft': '向左旋转',
@@ -180,14 +190,16 @@ window.__ModuleLoader__.load({
         'confirm.replaceText': '输入框中的文本和图片将被此草稿替换。',
         'toast.saved': '已保存为草稿',
         'toast.updated': '草稿已更新',
+        'toast.attachmentsAdded': '已添加附件',
         'toast.deleted': '草稿已删除',
         'toast.sent': '草稿已发送',
-        'toast.sendFailed': '草稿发送失败，仍保留在列表中',
+        'toast.sendFailed': '草稿发送失败。消息仍保留在输入框中，请重试。',
         'toast.busy': '输入框正忙，请稍后再试',
         'toast.empty': '没有可保存的内容',
-        'toast.filesUnsupported': '草稿仅支持文本和图片，请先移除其他文件',
+        'toast.attachmentMissing': '无法读取「{name}」。请重新添加并再次保存草稿。',
+        'toast.attachmentsUnreadable': '无法读取附件。请重新添加并再次保存草稿。',
         'toast.captureFailed': '无法读取草稿内容',
-        'toast.restoreFailed': '无法把图片恢复到输入框',
+        'toast.restoreFailed': '无法把附件恢复到输入框',
         'toast.scheduled': '已定时：{time}',
         'toast.scheduleCleared': '已移除发送时间',
         'toast.invalidTime': '请选择未来的日期和时间',
@@ -273,6 +285,19 @@ window.__ModuleLoader__.load({
       }
     }
 
+    function formatBytes(bytes) {
+      const value = Math.max(0, Number(bytes) || 0)
+      if (value < 1024) return String(value) + ' B'
+      const units = ['KB', 'MB', 'GB', 'TB']
+      let size = value / 1024
+      let unit = 0
+      while (size >= 1024 && unit < units.length - 1) {
+        size /= 1024
+        unit += 1
+      }
+      return (size >= 10 ? String(Math.round(size)) : String(Math.round(size * 10) / 10)) + ' ' + units[unit]
+    }
+
     function toLocalInput(timestamp) {
       const date = new Date(timestamp)
       return String(date.getFullYear()) + '-'
@@ -345,6 +370,43 @@ window.__ModuleLoader__.load({
     }
 
     /* -------------------------------------------------------------- store ---- */
+
+    /**
+     * Accept drafts written by v0.1 (ordered images) and by this version
+     * (ordered images and files). A malformed attachment is dropped instead of
+     * breaking the list, and the legacy `images` field becomes `attachments`.
+     * @param row - one stored or in-memory draft record.
+     * @returns the normalized record, or null when it is not a draft.
+     */
+    function normalizeRecord(row) {
+      if (!row || typeof row !== 'object') return null
+      if (typeof row.id !== 'string' || typeof row.sessionId !== 'string') return null
+      if (!Array.isArray(row.attachments)) {
+        const legacy = Array.isArray(row.images) ? row.images : []
+        row.attachments = legacy
+          .filter(image => image && image.blob)
+          .map(image => ({
+            id: typeof image.id === 'string' && image.id !== '' ? image.id : uid(),
+            kind: 'image',
+            name: typeof image.name === 'string' && image.name !== '' ? image.name : 'image',
+            type: typeof image.type === 'string' ? image.type : '',
+            blob: image.blob,
+          }))
+      }
+      delete row.images
+      row.attachments = row.attachments
+        .filter(attachment => attachment && attachment.blob)
+        .map(attachment => ({
+          id: typeof attachment.id === 'string' && attachment.id !== '' ? attachment.id : uid(),
+          kind: attachment.kind === 'file' ? 'file' : 'image',
+          name: typeof attachment.name === 'string' && attachment.name !== '' ? attachment.name : 'file',
+          type: typeof attachment.type === 'string' ? attachment.type : '',
+          blob: attachment.blob,
+        }))
+      if (typeof row.text !== 'string') row.text = ''
+      if (typeof row.createdAt !== 'number') row.createdAt = 0
+      return row
+    }
 
     function createDraftStore() {
       const records = new Map()
@@ -431,11 +493,8 @@ window.__ModuleLoader__.load({
           request.onsuccess = () => {
             const rows = Array.isArray(request.result) ? request.result : []
             for (const row of rows) {
-              if (!row || typeof row !== 'object' || typeof row.id !== 'string' || typeof row.sessionId !== 'string') continue
-              if (!Array.isArray(row.images)) row.images = []
-              if (typeof row.text !== 'string') row.text = ''
-              if (typeof row.createdAt !== 'number') row.createdAt = 0
-              records.set(row.id, row)
+              const normalized = normalizeRecord(row)
+              if (normalized) records.set(normalized.id, normalized)
             }
             emit()
           }
@@ -470,10 +529,12 @@ window.__ModuleLoader__.load({
       }
 
       function save(record) {
-        record.updatedAt = Date.now()
-        records.set(record.id, record)
+        const normalized = normalizeRecord(record)
+        if (!normalized) return
+        normalized.updatedAt = Date.now()
+        records.set(normalized.id, normalized)
         emit()
-        persistPut(record)
+        persistPut(normalized)
       }
 
       function remove(id) {
@@ -491,6 +552,57 @@ window.__ModuleLoader__.load({
     }
 
     const store = createDraftStore()
+
+    /* ------------------------------------------------------- file capture ---- */
+
+    /**
+     * Browser File objects seen entering a composer. The draft rail shows only
+     * names for generic files, so the bytes are remembered here when the host
+     * intake first receives them; saving a draft then matches the rail by name.
+     */
+    const capturedFiles = new Map()
+    const CAPTURED_FILE_LIMIT = 200
+
+    /** @param file - one browser file entering the composer. */
+    function rememberFile(file) {
+      try {
+        if (!file || typeof file !== 'object' || typeof file.name !== 'string') return
+        const key = file.name + '\u0000' + String(file.size) + '\u0000' + String(file.lastModified || 0)
+        capturedFiles.set(key, file)
+        while (capturedFiles.size > CAPTURED_FILE_LIMIT) {
+          const oldest = capturedFiles.keys().next()
+          if (oldest.done) break
+          capturedFiles.delete(oldest.value)
+        }
+      } catch (_error) { /* best effort */ }
+    }
+
+    /** @param files - a FileList or an array of browser files. */
+    function rememberFiles(files) {
+      if (!files) return
+      try {
+        for (const file of files) rememberFile(file)
+      } catch (_error) {
+        for (let index = 0; index < files.length; index += 1) rememberFile(files[index])
+      }
+    }
+
+    /**
+     * @param name - the file name shown by the rail card.
+     * @param size - optional byte size when the caller knows it.
+     * @returns the captured browser file, or null when its bytes were not seen.
+     */
+    function findCapturedFile(name, size) {
+      if (typeof name !== 'string' || name === '') return null
+      let exact = null
+      let any = null
+      for (const file of capturedFiles.values()) {
+        if (file.name !== name) continue
+        if (size === undefined || file.size === size) exact = file
+        any = file
+      }
+      return exact || any
+    }
 
     function useDrafts(sessionId) {
       const [items, setItems] = useState(() => store.list(sessionId))
@@ -574,10 +686,13 @@ window.__ModuleLoader__.load({
       return input.draft.trim() === '' && input.attachmentIds.length === 0
     }
 
-    function makeFile(image, index) {
-      const blob = image.blob
-      const type = (blob && blob.type) || image.type || 'image/png'
-      const name = image.name || fileNameFor('image-' + String(index + 1), { type })
+    function makeFile(attachment, index) {
+      const blob = attachment.blob
+      const type = (blob && blob.type) || attachment.type || ''
+      let name = attachment.name || ('attachment-' + String(index + 1))
+      if (attachment.kind === 'image') {
+        name = fileNameFor(name, blob && blob.type ? blob : { type: type || 'image/png' })
+      }
       try {
         return new File([blob], name, { type })
       } catch (_error) {
@@ -585,9 +700,9 @@ window.__ModuleLoader__.load({
       }
     }
 
-    async function injectImages(card, handle, images) {
-      if (!images.length) return true
-      const files = images.map(makeFile)
+    async function injectAttachments(card, handle, attachments) {
+      if (!attachments.length) return true
+      const files = attachments.map(makeFile)
       const before = composerInput(handle).attachmentIds.length
       const fileInput = card.querySelector('input[type="file"]')
       let dispatched = false
@@ -618,28 +733,39 @@ window.__ModuleLoader__.load({
       return waitFor(() => composerInput(handle).attachmentIds.length >= before + files.length, 8000)
     }
 
-    async function clickSendWhenReady(card) {
+    async function clickSendWhenReady(card, handle) {
       const deadline = Date.now() + 30000
       while (Date.now() < deadline) {
         const button = findSendButton(card)
         if (!button) return false
         if (button.disabled !== true) {
           button.click()
-          return true
+          // A click that starts no submission (for example the primary seat is
+          // still a Stop action) must not consume the draft.
+          if (composerInput(handle).phase !== 'plain') return true
+          return waitFor(() => composerInput(handle).phase !== 'plain', 1500)
         }
         await sleep(200)
       }
       return false
     }
 
-    async function waitForCommit(handle) {
-      const deadline = Date.now() + 6000
+    /**
+     * Watch one delivery settle without holding the draft list hostage.
+     * @returns `accepted` when the composer committed and emptied, `rejected`
+     * when it returned to plain with content still in it, and `timeout` while
+     * the Host is still working.
+     */
+    async function waitForSettlement(handle) {
+      const deadline = Date.now() + 30000
       while (Date.now() < deadline) {
         const input = composerInput(handle)
-        if (input.phase === 'plain' && input.draft === '' && input.attachmentIds.length === 0) return true
-        await sleep(150)
+        if (input.phase === 'plain') {
+          return input.draft === '' && input.attachmentIds.length === 0 ? 'accepted' : 'rejected'
+        }
+        await sleep(200)
       }
-      return false
+      return 'timeout'
     }
 
     function forceClearComposer(handle) {
@@ -688,26 +814,28 @@ window.__ModuleLoader__.load({
           handle.notify(translate('toast.restoreFailed'))
           return { ok: false, reason: 'restore' }
         }
-        if (record.images && record.images.length) {
-          const restored = await injectImages(card, handle, record.images)
+        if (record.attachments && record.attachments.length) {
+          const restored = await injectAttachments(card, handle, record.attachments)
           if (!restored) {
             handle.notify(translate('toast.restoreFailed'))
             return { ok: false, reason: 'restore' }
           }
         }
-        const clicked = await clickSendWhenReady(card)
+        const clicked = await clickSendWhenReady(card, handle)
         if (!clicked) {
           if (!quiet) handle.notify(translate('toast.noSend'))
           return { ok: false, reason: 'send' }
         }
-        const accepted = await waitForCommit(handle)
-        if (accepted) {
-          store.remove(record.id)
-          handle.notify(translate('toast.sent'))
-          return { ok: true }
+        // The send is under way: the draft leaves the list now, not after the
+        // Host round-trip. A refusal keeps the text in the composer for a retry.
+        store.remove(record.id)
+        const settlement = await waitForSettlement(handle)
+        if (settlement === 'rejected') {
+          handle.notify(translate('toast.sendFailed'))
+          return { ok: false, reason: 'rejected' }
         }
-        if (!quiet) handle.notify(translate('toast.sendFailed'))
-        return { ok: false, reason: 'rejected' }
+        if (settlement === 'accepted') handle.notify(translate('toast.sent'))
+        return { ok: true }
       } finally {
         delivering.delete(record.id)
         deliveringSessions.delete(record.sessionId)
@@ -754,24 +882,88 @@ window.__ModuleLoader__.load({
       }
     }
 
-    async function captureDraftImages(card) {
-      const nodes = Array.from(card.querySelectorAll('img')).filter(img => {
-        if (img.closest('[data-composer-overlay]') !== null) return false
-        const src = img.getAttribute('src') || ''
-        return src.startsWith('blob:') || src.startsWith('data:image/')
+    function isImagePreviewNode(img) {
+      if (typeof img.closest !== 'function') return false
+      if (img.closest('[data-composer-overlay]') !== null) return false
+      const src = img.getAttribute('src') || ''
+      return src.startsWith('blob:') || src.startsWith('data:image/')
+    }
+
+    /**
+     * The shipped pending-file card is the only div title=name inside the
+     * composer; the image thumbnails are buttons, so this does not match them.
+     */
+    function isFileCardNode(node) {
+      if (!node || node.tagName !== 'DIV') return false
+      const title = node.getAttribute('title')
+      if (typeof title !== 'string' || title === '') return false
+      if (typeof node.closest === 'function' && node.closest('[data-composer-overlay]') !== null) return false
+      const buttons = node.querySelectorAll(':scope > button')
+      if (buttons.length < 1) return false
+      return (node.textContent || '').indexOf(title) !== -1
+    }
+
+    /** @param card - the composer card. @returns rail nodes in draft order. */
+    function orderedAttachmentNodes(card) {
+      const nodes = []
+      for (const img of card.querySelectorAll('img')) {
+        if (isImagePreviewNode(img)) nodes.push({ kind: 'image', node: img })
+      }
+      for (const div of card.querySelectorAll('div[title]')) {
+        if (isFileCardNode(div)) nodes.push({ kind: 'file', node: div })
+      }
+      nodes.sort((left, right) => {
+        if (left.node === right.node) return 0
+        return (left.node.compareDocumentPosition(right.node) & 4) ? -1 : 1
       })
-      const images = []
-      for (const img of nodes) {
-        const blob = await blobFromImage(img)
-        if (!blob) throw new Error('image read failed')
-        images.push({
+      return nodes
+    }
+
+    /**
+     * Read the composer's current attachments in draft order. Images are read
+     * from their preview URL; generic files are matched to the browser File
+     * objects remembered at intake by their displayed name.
+     * @param card - the composer card.
+     * @param expectedCount - current InputState attachment count, when known.
+     * @returns ordered attachments ready to persist.
+     */
+    async function captureDraftAttachments(card, expectedCount) {
+      const nodes = orderedAttachmentNodes(card)
+      if (typeof expectedCount === 'number' && nodes.length !== expectedCount) {
+        throw new Error('attachment count mismatch: ' + String(nodes.length) + ' != ' + String(expectedCount))
+      }
+      const attachments = []
+      for (const entry of nodes) {
+        if (entry.kind === 'image') {
+          const img = entry.node
+          const blob = await blobFromImage(img)
+          if (!blob) throw new Error('image read failed')
+          attachments.push({
+            id: uid(),
+            kind: 'image',
+            name: fileNameFor(img.alt, blob),
+            type: blob.type || 'image/png',
+            blob,
+          })
+          continue
+        }
+        const node = entry.node
+        const name = node.getAttribute('title') || ''
+        const file = findCapturedFile(name)
+        if (!file) {
+          const error = new Error('file bytes unavailable')
+          error.attachmentName = name
+          throw error
+        }
+        attachments.push({
           id: uid(),
-          name: fileNameFor(img.alt, blob),
-          type: blob.type || 'image/png',
-          blob,
+          kind: 'file',
+          name: file.name || name,
+          type: file.type || '',
+          blob: file,
         })
       }
-      return images
+      return attachments
     }
 
     /* -------------------------------------------------------------- icons ---- */
@@ -868,6 +1060,13 @@ window.__ModuleLoader__.load({
       ])
     }
 
+    function IconFile(props) {
+      return Svg(props, [
+        h('path', { key: 'p1', d: 'M9.5 1.8H4.2A1.4 1.4 0 0 0 2.8 3.2v9.6A1.4 1.4 0 0 0 4.2 14.2h7.6a1.4 1.4 0 0 0 1.4-1.4V5.7Z' }),
+        h('path', { key: 'p2', d: 'M9.4 1.9v3.9h3.9' }),
+      ])
+    }
+
     /* ---------------------------------------------------------------- css ---- */
 
     const CSS = `
@@ -892,6 +1091,10 @@ window.__ModuleLoader__.load({
 .dcd-text { font-size: 13px; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .dcd-text.dcd-muted { color: var(--dsw-alias-label-secondary); font-style: italic; }
 .dcd-thumbs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.dcd-attachments { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 8px; }
+.dcd-file-chip { display: inline-flex; align-items: center; gap: 6px; max-width: 260px; padding: 5px 8px; border: 1px solid var(--dsw-alias-border-l1); border-radius: 8px; background: var(--dsw-alias-bg-base); color: var(--dsw-alias-label-primary); font-size: 11.5px; line-height: 1.3; }
+.dcd-file-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dcd-file-size { flex: none; color: var(--dsw-alias-label-secondary); }
 .dcd-thumb { width: 56px; height: 56px; flex: none; border-radius: 8px; border: 1px solid var(--dsw-alias-border-l1); background: var(--dsw-alias-bg-base); object-fit: cover; }
 .dcd-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 10px; margin-top: 8px; font-size: 11px; color: var(--dsw-alias-label-secondary); }
 .dcd-scheduled { color: var(--dsw-alias-brand-primary); font-weight: 500; }
@@ -914,6 +1117,11 @@ window.__ModuleLoader__.load({
 .dcd-editor-image { display: flex; align-items: center; gap: 10px; padding: 6px; border: 1px solid var(--dsw-alias-border-l1); border-radius: 10px; }
 .dcd-editor-image img { width: 52px; height: 52px; flex: none; border-radius: 6px; object-fit: cover; background: var(--dsw-alias-bg-base); }
 .dcd-editor-image .dcd-image-name { flex: 1; min-width: 0; font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dcd-field-row { flex-direction: row; align-items: center; justify-content: space-between; gap: 10px; }
+.dcd-attach-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.dcd-editor-file { display: flex; align-items: center; gap: 10px; padding: 6px 8px; border: 1px solid var(--dsw-alias-border-l1); border-radius: 10px; }
+.dcd-editor-file .dcd-file-name { flex: 1; min-width: 0; font-size: 12px; }
+.dcd-editor-file .dcd-file-size { flex: none; font-size: 11px; }
 .dcd-actions { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 8px; padding: 14px 18px; border-top: 1px solid var(--dsw-alias-border-l1); margin-top: 12px; }
 .dcd-btn { padding: 7px 14px; border: 1px solid var(--dsw-alias-border-l1); border-radius: 9px; background: transparent; color: var(--dsw-alias-label-primary); font: inherit; font-size: 13px; line-height: 1.3; cursor: pointer; }
 .dcd-btn:hover { background: var(--dsw-alias-bg-layer-2); }
@@ -1152,11 +1360,11 @@ window.__ModuleLoader__.load({
         setMenu({ kind: 'draft', draftId: draft.id, x, y })
       }, [])
 
-      const captureImages = async () => {
+      const captureAttachments = async expectedCount => {
         const card = findCard()
         if (!card) return null
-        const images = await captureDraftImages(card)
-        return { card, images }
+        const attachments = await captureDraftAttachments(card, expectedCount)
+        return { card, attachments }
       }
 
       const saveCurrentAsDraft = async () => {
@@ -1175,9 +1383,11 @@ window.__ModuleLoader__.load({
         const snapshotIds = Array.from(current.attachmentIds)
         let captured
         try {
-          captured = await captureImages()
-        } catch (_error) {
-          showToast(t('toast.captureFailed'))
+          captured = await captureAttachments(snapshotIds.length)
+        } catch (error) {
+          showToast(error && error.attachmentName
+            ? t('toast.attachmentMissing', { name: error.attachmentName })
+            : t('toast.attachmentsUnreadable'))
           return
         }
         if (!captured) return
@@ -1187,8 +1397,8 @@ window.__ModuleLoader__.load({
           showToast(t('toast.busy'))
           return
         }
-        if (captured.images.length !== snapshotIds.length) {
-          showToast(t('toast.filesUnsupported'))
+        if (captured.attachments.length !== snapshotIds.length) {
+          showToast(t('toast.attachmentsUnreadable'))
           return
         }
         const now = Date.now()
@@ -1196,7 +1406,7 @@ window.__ModuleLoader__.load({
           id: uid(),
           sessionId,
           text: snapshotText,
-          images: captured.images,
+          attachments: captured.attachments,
           createdAt: now,
           updatedAt: now,
           scheduledAt: null,
@@ -1261,7 +1471,7 @@ window.__ModuleLoader__.load({
         if (!editing) return
         const record = store.get(editing.record.id)
         if (record) {
-          store.save(Object.assign({}, record, { text: editing.text, images: editing.images }))
+          store.save(Object.assign({}, record, { text: editing.text, attachments: editing.attachments }))
           showToast(t('toast.updated'))
         }
         setEditing(null)
@@ -1307,7 +1517,7 @@ window.__ModuleLoader__.load({
               setEditing({
                 record,
                 text: record.text,
-                images: record.images.map(image => Object.assign({}, image)),
+                attachments: record.attachments.map(attachment => Object.assign({}, attachment)),
               })
             },
           },
@@ -1387,29 +1597,54 @@ window.__ModuleLoader__.load({
           onChangeText: text => {
             setEditing(current => (current ? Object.assign({}, current, { text }) : current))
           },
-          onRemoveImage: id => {
+          onRemoveAttachment: id => {
             setEditing(current => (current
-              ? Object.assign({}, current, { images: current.images.filter(image => image.id !== id) })
+              ? Object.assign({}, current, {
+                attachments: current.attachments.filter(attachment => attachment.id !== id),
+              })
               : current))
           },
-          onEditImage: imageId => {
-            const index = editing.images.findIndex(image => image.id === imageId)
+          onAddAttachments: files => {
+            if (!files || files.length === 0) return
+            const added = []
+            for (const file of files) {
+              if (!file || typeof file.name !== 'string') continue
+              const image = typeof file.type === 'string' && file.type.startsWith('image/')
+              added.push({
+                id: uid(),
+                kind: image ? 'image' : 'file',
+                name: file.name,
+                type: file.type || '',
+                blob: file,
+              })
+            }
+            if (added.length === 0) return
+            setEditing(current => (current
+              ? Object.assign({}, current, { attachments: current.attachments.concat(added) })
+              : current))
+            showToast(t('toast.attachmentsAdded'))
+          },
+          onEditImage: attachmentId => {
+            const index = editing.attachments.findIndex(attachment => attachment.id === attachmentId)
             if (index >= 0) setImageEdit({ index })
           },
           onSave: saveEdit,
           onCancel: () => { setEditing(null); setImageEdit(null) },
         }) : null,
 
-        imageEdit && editing && editing.images[imageEdit.index] ? h(ImageEditorDialog, {
-          key: editing.images[imageEdit.index].id,
+        imageEdit && editing && editing.attachments[imageEdit.index]
+          && editing.attachments[imageEdit.index].kind === 'image' ? h(ImageEditorDialog, {
+          key: editing.attachments[imageEdit.index].id,
           t,
-          image: editing.images[imageEdit.index],
+          image: editing.attachments[imageEdit.index],
           onApply: next => {
             const index = imageEdit.index
             setEditing(current => {
               if (!current) return current
-              const images = current.images.map((image, position) => (position === index ? next : image))
-              return Object.assign({}, current, { images })
+              const attachments = current.attachments.map((attachment, position) => (
+                position === index ? next : attachment
+              ))
+              return Object.assign({}, current, { attachments })
             })
             setImageEdit(null)
           },
@@ -1490,12 +1725,20 @@ window.__ModuleLoader__.load({
         },
       },
       h('div', { className: 'dcd-text' + (record.text.trim() === '' ? ' dcd-muted' : '') },
-        record.text.trim() === '' ? t('draft.imageOnly') : record.text),
-      record.images.length > 0
-        ? h('div', { className: 'dcd-thumbs' }, record.images.map(image => h(Thumb, {
-          key: image.id,
-          blob: image.blob,
-        })))
+        record.text.trim() === '' ? t('draft.attachmentsOnly') : record.text),
+      record.attachments.length > 0
+        ? h('div', { className: 'dcd-attachments' }, record.attachments.map(attachment => (
+          attachment.kind === 'image'
+            ? h(Thumb, { key: attachment.id, blob: attachment.blob })
+            : h('span', {
+              key: attachment.id,
+              className: 'dcd-file-chip',
+              title: attachment.name,
+            },
+            h(IconFile, { size: 14 }),
+            h('span', { className: 'dcd-file-name' }, attachment.name),
+            h('span', { className: 'dcd-file-size' }, formatBytes(attachment.blob ? attachment.blob.size : 0)))
+        )))
         : null,
       h('div', { className: 'dcd-meta' },
         h('span', null, t('draft.savedAt', { time: formatTime(record.createdAt) })),
@@ -1515,13 +1758,21 @@ window.__ModuleLoader__.load({
         }, h(IconMore, { size: 15 }))))
     }
 
-    function EditDraftDialog({ t, draft, onChangeText, onRemoveImage, onEditImage, onSave, onCancel }) {
+    function EditDraftDialog({
+      t, draft, onChangeText, onRemoveAttachment, onAddAttachments, onEditImage, onSave, onCancel,
+    }) {
       const textRef = useRef(null)
+      const photoRef = useRef(null)
+      const fileRef = useRef(null)
       useEffect(() => {
         if (textRef.current) {
           try { textRef.current.focus({ preventScroll: true }) } catch (_error) { /* ignore */ }
         }
       }, [])
+      const pick = files => {
+        const picked = files ? Array.from(files) : []
+        if (picked.length > 0) onAddAttachments(picked)
+      }
       return h(Modal, {
         t,
         title: t('edit.title'),
@@ -1551,26 +1802,69 @@ window.__ModuleLoader__.load({
           placeholder: t('edit.placeholder'),
           onChange: event => { onChangeText(event.target.value) },
         })),
-      h('div', { key: 'images-label', className: 'dcd-field' },
-        h('label', null, t('edit.images'))),
-      draft.images.length === 0
-        ? h('div', { key: 'no-images', className: 'dcd-hint' }, t('edit.noImages'))
-        : h('div', { key: 'images', className: 'dcd-editor-images' }, draft.images.map(image => h('div', {
-          key: image.id,
-          className: 'dcd-editor-image',
-        },
-        h(Thumb, { blob: image.blob, className: 'dcd-thumb' }),
-        h('span', { className: 'dcd-image-name', title: image.name }, image.name),
-        h('button', {
-          type: 'button',
-          className: 'dcd-btn',
-          onClick: () => { onEditImage(image.id) },
-        }, t('edit.imageEdit')),
-        h('button', {
-          type: 'button',
-          className: 'dcd-btn dcd-danger',
-          onClick: () => { onRemoveImage(image.id) },
-        }, t('edit.imageRemove'))))))
+      h('div', { key: 'attachments-label', className: 'dcd-field dcd-field-row' },
+        h('label', null, t('edit.attachments')),
+        h('div', { className: 'dcd-attach-actions' },
+          h('button', {
+            type: 'button',
+            className: 'dcd-btn',
+            onClick: () => { if (photoRef.current) photoRef.current.click() },
+          }, t('edit.addPhoto')),
+          h('button', {
+            type: 'button',
+            className: 'dcd-btn',
+            onClick: () => { if (fileRef.current) fileRef.current.click() },
+          }, t('edit.addFiles')),
+          h('input', {
+            ref: photoRef,
+            type: 'file',
+            accept: 'image/*',
+            multiple: true,
+            hidden: true,
+            onChange: event => {
+              const picked = event.target.files
+              event.target.value = ''
+              pick(picked)
+            },
+          }),
+          h('input', {
+            ref: fileRef,
+            type: 'file',
+            multiple: true,
+            hidden: true,
+            onChange: event => {
+              const picked = event.target.files
+              event.target.value = ''
+              pick(picked)
+            },
+          }))),
+      draft.attachments.length === 0
+        ? h('div', { key: 'no-attachments', className: 'dcd-hint' }, t('edit.noAttachments'))
+        : h('div', { key: 'attachments', className: 'dcd-editor-images' }, draft.attachments.map(attachment => (
+          attachment.kind === 'image'
+            ? h('div', { key: attachment.id, className: 'dcd-editor-image' },
+              h(Thumb, { blob: attachment.blob, className: 'dcd-thumb' }),
+              h('span', { className: 'dcd-image-name', title: attachment.name }, attachment.name),
+              h('button', {
+                type: 'button',
+                className: 'dcd-btn',
+                onClick: () => { onEditImage(attachment.id) },
+              }, t('edit.imageEdit')),
+              h('button', {
+                type: 'button',
+                className: 'dcd-btn dcd-danger',
+                onClick: () => { onRemoveAttachment(attachment.id) },
+              }, t('edit.remove')))
+            : h('div', { key: attachment.id, className: 'dcd-editor-file' },
+              h(IconFile, { size: 18 }),
+              h('span', { className: 'dcd-file-name', title: attachment.name }, attachment.name),
+              h('span', { className: 'dcd-file-size' }, formatBytes(attachment.blob ? attachment.blob.size : 0)),
+              h('button', {
+                type: 'button',
+                className: 'dcd-btn dcd-danger',
+                onClick: () => { onRemoveAttachment(attachment.id) },
+              }, t('edit.remove')))
+        ))))
     }
 
     function ImageEditorDialog({ t, image, onApply, onCancel }) {
@@ -1743,6 +2037,7 @@ window.__ModuleLoader__.load({
           if (!blob) throw new Error('empty image')
           onApply({
             id: image.id,
+            kind: 'image',
             blob,
             type: 'image/png',
             name: pngNameFor(image.name),
@@ -1817,7 +2112,7 @@ window.__ModuleLoader__.load({
       return h(Modal, {
         t,
         title: t('schedule.title'),
-        subtitle: draft.text.trim() === '' ? t('draft.imageOnly') : draft.text.slice(0, 80),
+        subtitle: draft.text.trim() === '' ? t('draft.attachmentsOnly') : draft.text.slice(0, 80),
         onClose: onCancel,
         footer: [
           draft.scheduledAt ? h('button', {
@@ -1888,8 +2183,10 @@ window.__ModuleLoader__.load({
         store,
         translate,
         deliverDraft,
-        captureDraftImages,
-        injectImages,
+        captureDraftAttachments,
+        injectAttachments,
+        rememberFiles,
+        findCapturedFile,
         flushDue,
         handles,
         DraftsDock,
@@ -1915,6 +2212,27 @@ window.__ModuleLoader__.load({
         } catch (_error) {
           serviceT = null
         }
+
+        ctx.effect(() => {
+          const onChange = event => {
+            const target = event.target
+            if (target && typeof target === 'object' && target.files) rememberFiles(target.files)
+          }
+          const onPaste = event => {
+            if (event.clipboardData) rememberFiles(event.clipboardData.files)
+          }
+          const onDrop = event => {
+            if (event.dataTransfer) rememberFiles(event.dataTransfer.files)
+          }
+          document.addEventListener('change', onChange, true)
+          document.addEventListener('paste', onPaste, true)
+          document.addEventListener('drop', onDrop, true)
+          return () => {
+            document.removeEventListener('change', onChange, true)
+            document.removeEventListener('paste', onPaste, true)
+            document.removeEventListener('drop', onDrop, true)
+          }
+        }, 'dsh-composer-drafts: attachment file capture')
 
         ctx.effect(() => {
           void store.load()

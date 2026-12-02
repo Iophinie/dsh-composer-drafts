@@ -1,9 +1,9 @@
 {
   "name": "@local/dsh-composer-drafts",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
-  "description": "Drafts and send-time scheduling in the DeepSeek Harness composer: right-click Send to keep the message for later, edit its text and images, send it now, or schedule it.",
+  "description": "Drafts and send-time scheduling in the DeepSeek Harness composer: right-click Send to keep the message with its text, photos, and files for later, edit it, send it now, or schedule it.",
   "author": "Iophinie",
   "license": "MIT",
   "repository": {
